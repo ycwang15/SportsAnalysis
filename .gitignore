@@ -1,0 +1,43 @@
+#ignore
+*.mp4
+*.mov
+*.avi
+*.mkv
+# 忽略模型和权重
+*.pt
+*.pth
+*.onnx
+
+# 虚拟环境
+.venv/
+
+# 模型权重
+*.pt
+*.pth
+*.onnx
+
+# 数据/结果目录（按项目情况调整）
+runs/
+outputs/
+datasets/
+videos/
+
+# 编译缓存 & 系统文件
+__pycache__/
+*.log
+.DS_Store
+
+
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
